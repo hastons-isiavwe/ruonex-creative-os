@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Models
+*.pt
+
+# Audio/Data
+backend/data/
+backend/dataset_satb/
+backend/dataset_keyboard/
+
+# Outputs
+outputs/
+exports/
+videos/
+audio/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Env
+.env
